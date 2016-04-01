@@ -1,7 +1,8 @@
 # CQRSAzure 
 
-## A designer and framework for building Command-Query Responsibility Segregation and Event Sourcing based systems hosted on Microsoft Azure storage.
+_A designer and framework for building Command-Query Responsibility Segregation and Event Sourcing based systems hosted on Microsoft Azure storage._
 
-This project comprises two parts: a **designer** which is a Visual Studio hosted graphical tool to allow you do design your aggregates, events, projections, commands and queries and a **framework** which is the backing classes used to host the resulting model on a Microsoft Azure storage back end
+## Introduction
+This project comprises two parts: a **designer** which is a Visual Studio hosted graphical tool to allow you do design your aggregates, events, projections, commands and queries and a **framework** which is the backing classes used to host the resulting model on a Microsoft Azure storage back end.
 
 
