@@ -1,1 +1,3 @@
 # Quick Links
+
+* [Recommended Reading]
