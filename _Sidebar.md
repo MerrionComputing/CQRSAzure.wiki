@@ -1,3 +1,5 @@
 # Quick Links
 
-* [Recommended Reading]
+* [[Recommended Reading]]
+* [[CQRS Designer]]
+* [[CQRS Framework]]
