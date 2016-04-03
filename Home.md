@@ -6,3 +6,4 @@ _A designer and framework for building Command-Query Responsibility Segregation 
 This project comprises two parts: a **designer** which is a Visual Studio hosted graphical tool to allow you do design your aggregates, events, projections, commands and queries and a **framework** which is the backing classes used to host the resulting model on a Microsoft Azure storage back end.
 
 
+![Designer](https://github.com/MerrionComputing/CQRSAzure/blob/master/CQRSAzure/Images/Aggregate_Projection_Events_QueryDefinition_CommandDefinition.PNG)
