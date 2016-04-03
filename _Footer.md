@@ -1,1 +1,1 @@
-[[Recommended Reading]] [[Definition of terms]] - [[CQRS Designer]] - [[CQRS Framework]]
+[[Recommended Reading]] - [[Definition of terms]] - [[CQRS Designer]] - [[CQRS Framework]]
