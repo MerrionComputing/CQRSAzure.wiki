@@ -2,7 +2,8 @@ The following terms are used within this project.  Their definition may not exac
 
 # [[Aggregate]]
 
-An aggregate is any business meaningful thing that is uniquely identifiable.  This is somewhat analogous to an Entity in a relational model.  
+An aggregate is any business meaningful thing that is uniquely identifiable.  (This is somewhat analogous to an Entity in a relational model.)
+An aggregate is something to which events can occur
 
 # [[Event]]
 
@@ -27,3 +28,6 @@ A query runs a given projection over a set of aggregate instances, identified by
 # [[Command]]
 
 A command executes some state changing operation over the given aggregates in the selected identity group against which it is to run.  The additional properties from the command definition can be used in appending event(s) to their event streams.
+
+# [[Domain]]
+A domain (or sometimes referred to as a bounded context) is an explicitly defined context within which we are using a common model.  Entity names and event streams will be consistent within the domain.  In the CQRS designer there is a one-to-one mapping between each domain and the [[Model]]
