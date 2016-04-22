@@ -12,3 +12,6 @@ If you are new to CQRS or Event Sourcing based systems the following articles ma
 * [How to: Create Project Templates](http://msdn.microsoft.com/en-us/library/xkh1wxd8.aspx)
 * [How to: Substitute Parameters in a Template](http://msdn.microsoft.com/en-us/library/ms185311.aspx)
 * [Template parameters](http://msdn.microsoft.com/en-us/library/eehb4faa.aspx)
+
+## Other
+* [Martin Fowler's videos] (http://martinfowler.com/articles/201604-videos.html)
