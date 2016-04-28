@@ -1,0 +1,3 @@
+An identity group is a business-meaningful collection of instances of a given aggregate type.  It allows us to run commands or queries against a set of these aggregates, either as the set stands now or as it stood at a particular point in time, without having to know the underlying technical implementation that specifies if an instance should be in that group or not.
+
+Membership of an identity group is evaluated by running a [[classifier]] over it.  
